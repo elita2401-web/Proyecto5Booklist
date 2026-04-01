@@ -1,45 +1,65 @@
-# BookList – SPA con Vue.js
+# 🛍️ Vue Product Showcase
 
-**BookList** es una aplicación web desarrollada con **Vue.js** que permite gestionar un catálogo de libros de forma interactiva.
-La aplicación fue creada como proyecto del módulo **Desarrollo de Interfaces Interactivas con Framework Vue**.
+Aplicación SPA desarrollada con Vue.js que permite visualizar un catálogo de productos consumidos desde una API externa, aplicar filtros por categoría y mostrar información de manera dinámica.
 
-## Funcionalidades
+---
 
-* Agregar libros mediante un formulario interactivo
-* Visualizar una lista de libros disponibles
-* Eliminar libros del catálogo
-* Navegar entre vistas usando **Vue Router**
-* Ver el detalle de cada libro mediante **rutas dinámicas**
+## 🚀 Tecnologías utilizadas
 
-## Tecnologías utilizadas
+- Vue 3
+- Vuex (gestión de estado)
+- Axios (consumo de API)
+- Element Plus (librería UI)
+- Jest (pruebas unitarias)
+- Cypress (pruebas end-to-end)
 
-* Vue.js
-* Vue Router
-* JavaScript
-* HTML
-* CSS
+---
 
-## Instalación y ejecución
+## 🌐 Fuente de datos
 
-1. Clonar el repositorio
-2. Instalar dependencias
+Se utiliza una API pública para obtener los productos:
 
-```
+https://dummyjson.com/products
+
+---
+
+## ⚙️ Instalación y ejecución
+
+1. Clonar repositorio:
+```bash
+git clone <TU_LINK_GITHUB>
+Ingresar al proyecto:
+cd product-showcase
+Instalar dependencias:
 npm install
-```
-
-3. Ejecutar la aplicación
-
-```
+Ejecutar servidor:
 npm run serve
-```
-
-Luego abrir en el navegador:
-
-```
+Abrir en navegador:
 http://localhost:8080
-```
+🧪 Pruebas
+Unitarias (Jest)
+npx jest
+End-to-End (Cypress)
+npx cypress open
+🎯 Funcionalidades
+Visualización de productos desde API
+Filtro por categoría
+Gestión de estado global con Vuex
+Manejo de estados: loading, error y empty
+Interfaz moderna con Element Plus
+Diseño responsive tipo catálogo
+🎨 Decisiones técnicas
+Se utilizó Vuex para centralizar el estado y facilitar la escalabilidad.
+Se eligió Element Plus por su compatibilidad con Vue 3 y facilidad de integración.
+Se utilizó una API externa para simular un entorno real de consumo de datos.
+Se implementaron pruebas con Jest y Cypress para asegurar la calidad del sistema.
+📸 Evidencias
 
-## Autor
+Se incluyen capturas de:
 
-Proyecto desarrollado por **Elizabeth Díaz** como parte del curso *Front End Trainee*.
+Ejecución de pruebas unitarias
+Ejecución de pruebas end-to-end
+Interfaz final de la aplicación
+👩‍💻 Autor
+
+Proyecto desarrollado como parte del módulo de Desarrollo de Aplicaciones Front-End con Vue.

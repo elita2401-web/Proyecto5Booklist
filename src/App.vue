@@ -1,93 +1,40 @@
 <template>
   <div id="app">
 
-    <h1>BookList</h1>
+    <AppHeader />
 
-    <nav>
-      <router-link to="/">Inicio</router-link> |
-      <router-link to="/libros">Lista de libros</router-link>
-    </nav>
+    <ProductList />
 
-    <hr>
-
-    <router-view></router-view>
+    <AppFooter />
 
   </div>
 </template>
 
 <script>
+import AppHeader from "./components/AppHeader.vue";
+import ProductList from "./components/ProductList.vue";
+import AppFooter from "./components/AppFooter.vue";
 
 export default {
-  name: "App"
-};
-
+  name: "App",
+  components: {
+    AppHeader,
+    ProductList,
+    AppFooter
+  }
+}
 </script>
 
 <style>
+/* fondo general */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #f5f7fa, #e4ecf7);
+}
 
+/* contenedor principal */
 #app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
   text-align: center;
-  margin-top: 40px;
-  max-width: 800px;
-  margin-left: auto;
-  margin-right: auto;
 }
-
-/* botones */
-
-button {
-  background-color: #42b983;
-  color: white;
-  border: none;
-  padding: 8px 16px;
-  margin: 5px;
-  border-radius: 6px;
-  font-size: 14px;
-  cursor: pointer;
-  transition: 0.2s;
-}
-
-button:hover {
-  background-color: #369f6b;
-}
-
-.delete-btn {
-  background-color: #e74c3c;
-}
-
-.delete-btn:hover {
-  background-color: #c0392b;
-}
-
-nav {
-  margin-bottom: 20px;
-}
-
-nav a {
-  text-decoration: none;
-  color: #42b983;
-  font-weight: bold;
-  margin: 0 10px;
-}
-
-nav a:hover {
-  text-decoration: underline;
-}
-
-nav {
-  margin-bottom: 20px;
-}
-
-nav a {
-  text-decoration: none;
-  color: #42b983;
-  font-weight: bold;
-  margin: 0 10px;
-}
-
-nav a:hover {
-  text-decoration: underline;
-}
-
 </style>
